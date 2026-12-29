@@ -9,7 +9,6 @@ Soy desarrollador de software en formación, interesado en la creación de aplic
 - HTML5
 - CSS3
 - JavaScript
-- TypeScript (si lo utilizaste)
 
 ### Backend
 - Java

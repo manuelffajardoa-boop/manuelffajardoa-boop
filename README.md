@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**manuelffajardoa-boop/manuelffajardoa-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Soy Manuel Felipe Fajardo 
+Estudiante de Ingeniería en Sistemas en la Universidad Autónoma de Manizales.
 
-Here are some ideas to get you started:
+Soy desarrollador de software en formación, interesado en la creación de aplicaciones, desarrollo web y soluciones tecnológicas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologías y herramientas
+
+- Java
+- JavaScript
+- HTML5 y CSS3
+- Node.js
+- Express
+- MySQL
+- Git y GitHub
+- Postman
+
+## Proyectos destacados
+
+### Sistema de reservas
+Aplicación orientada a la gestión de reservas, autenticación y conexión con bases de datos.
+
+[Ver proyecto](https://github.com/manuelffajardoa-boop/Reservas-Angular-Postman)
+
+### OFSU
+Proyecto web académico enfocado en la visualización de información de tránsito mediante interfaces y paneles gráficos.
+
+[Ver proyecto](https://github.com/manuelffajardoa-boop/ProyectoOFSU)
+
+### Agencia de plataformas
+Ejercicio de programación orientada a objetos desarrollado en Java.
+
+[Ver proyecto](https://github.com/manuelffajardoa-boop/Agencia-plataformas-)
+
+## Objetivo profesional
+
+Seguir aprendiendo, fortalecer mis conocimientos en desarrollo de software y adquirir experiencia en proyectos y entornos profesionales.
+
+## Contacto
+
+- GitHub: [@manuelffajardoa-boop](https://github.com/manuelffajardoa-boop)

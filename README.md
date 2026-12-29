@@ -4,16 +4,27 @@ Estudiante de Ingeniería en Sistemas en la Universidad Autónoma de Manizales.
 
 Soy desarrollador de software en formación, interesado en la creación de aplicaciones, desarrollo web y soluciones tecnológicas.
 
-## Tecnologías y herramientas
-
-- Java
+### Frontend
+- Angular
+- HTML5
+- CSS3
 - JavaScript
-- HTML5 y CSS3
+- TypeScript (si lo utilizaste)
+
+### Backend
+- Java
 - Node.js
 - Express
+- PHP
+
+### Bases de datos
 - MySQL
+
+### Herramientas
 - Git y GitHub
 - Postman
+- Visual Studio Code
+- NetBeans
 
 ## Proyectos destacados
 
